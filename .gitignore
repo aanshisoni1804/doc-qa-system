@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Backend uploads / local files
+uploads/
+session_store.json
+
+# Node
+node_modules/
+
+# OS files
+Thumbs.db
+.DS_Store
