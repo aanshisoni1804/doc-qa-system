@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* LoaderBar animation */
+@keyframes loaderBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.loader-bar {
+  animation: loaderBar 3s ease-in-out forwards;
+}
